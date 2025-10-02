@@ -1,0 +1,1 @@
+This project contains a small integration with 'mercado pago', a basic payment crud, each new record generates a payment link, when the customer makes the payment, the api is notified through a webhook in the endpoint 'api/webhook/mercadopago' the payment status is updated in the database.
